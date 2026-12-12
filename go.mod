@@ -1,5 +1,5 @@
 module github.com/unusualnorm/echovr_lib
 
-go 1.21.4
+go 1.25
 
-require github.com/klauspost/compress v1.15.2
+require github.com/klauspost/compress v1.20.2
